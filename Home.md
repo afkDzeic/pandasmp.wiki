@@ -1,1 +1,1 @@
-Welcome to the pandasmp wiki!
+### PandaSMP wikisine hoşgeldin
