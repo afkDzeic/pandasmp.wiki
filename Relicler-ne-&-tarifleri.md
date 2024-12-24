@@ -2,7 +2,7 @@
 offhand(sol el) slotunda bulundurduğunda belli efektleri her 15 saniyede 1 kere veriyor
 
 
-
+*
 
 Tarifler:
 
