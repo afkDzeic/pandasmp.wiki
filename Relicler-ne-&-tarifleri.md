@@ -1,5 +1,5 @@
 # Relicler Ne?
-offhand(sol el) slotunda bulundurduğunda belirli efektleri kazanırsın:
+offhand(sol el) slotunda bulundurduğunda belirli efektleri kazanırsın ;
 
 * Güç
 
