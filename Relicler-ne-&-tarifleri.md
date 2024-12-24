@@ -1,6 +1,6 @@
 # Relicler Ne?
 offhand(sol el) slotunda bulundurduğunda belirli efektleri kazanırsın ;
-
+(sıralama yok sadece var olan efektler bunlar)
 * Güç
 
 * Hız
